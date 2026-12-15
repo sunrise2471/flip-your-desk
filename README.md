@@ -1,5 +1,9 @@
 # Flip Your Desk
 
+[![ci](https://github.com/sunrise2471/flip-your-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/sunrise2471/flip-your-desk/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/sunrise2471/flip-your-desk)](https://github.com/sunrise2471/flip-your-desk/releases)
+[![license](https://img.shields.io/github/license/sunrise2471/flip-your-desk)](LICENSE)
+
 把桌面图标全部翻面，从牌堆里随机抽出图标，再凭记忆放回原来的位置。
 
 [English](README.en.md) · 许可证：MIT

@@ -1,0 +1,41 @@
+name: Bug 报告
+description: 图标翻面、拖拽、计时或保存异常
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 预期行为与实际行为；能否稳定复现
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      description: 启动窗显示的版本
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: 系统
+      options:
+        - Windows 11
+        - Windows 10
+        - 其它
+    validations:
+      required: true
+
+  - type: input
+    id: display
+    attributes:
+      label: 显示环境
+      description: 缩放比例、显示器数量（多屏/DPI 混合是高危场景）
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图或报错
+      description: 拖进来即可
