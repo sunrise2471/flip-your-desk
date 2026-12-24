@@ -22,7 +22,7 @@ Flip every desktop icon face down, draw the real icons back at random, and put e
 
 ## Install
 
-Grab a build from [Releases](https://github.com/1yang2471/flip-your-desk/releases):
+Grab a build from [Releases](https://github.com/sunrise2471/flip-your-desk/releases):
 
 - `Flip.Your.Desk_0.4.0_x64-setup.exe`: NSIS installer for the current user
 

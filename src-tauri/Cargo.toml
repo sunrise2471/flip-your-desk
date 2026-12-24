@@ -2,7 +2,7 @@
 name = "flip-your-desk"
 version = "0.4.0"
 description = "Turn your desktop icons into a memory card game"
-authors = ["1yang2471"]
+authors = ["sunrise2471"]
 license = "MIT"
 edition = "2021"
 rust-version = "1.77"

@@ -26,7 +26,7 @@
 
 ## 安装
 
-从 [Releases](https://github.com/1yang2471/flip-your-desk/releases) 下载：
+从 [Releases](https://github.com/sunrise2471/flip-your-desk/releases) 下载：
 
 - `Flip.Your.Desk_0.4.0_x64-setup.exe`：安装版（NSIS，为当前用户安装）
 
